@@ -1,0 +1,6 @@
+# Raw photo dump (~1 GB). The site only uses the compressed copies in public/photos.
+drive-download-*/
+# Local tooling output
+.gstack/
+out/
+.next/
